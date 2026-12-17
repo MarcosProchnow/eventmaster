@@ -34,7 +34,7 @@ flowchart LR
 Dentro da API, cada módulo (`identity`, `events`, `orders`, `payments`, `notifications`) segue a mesma estrutura Hexagonal: `http` → `application` (casos de uso e portas) → `domain` (regras puras), com `infra` implementando as portas. Detalhes em [C4](docs/diagramas/c4.md) e [4+1](docs/diagramas/4mais1.md).
 
 ## O projeto em números
-Verificados em 17/11/2026.
+Verificados em 17/12/2026.
 
 | | |
 |---|---|
