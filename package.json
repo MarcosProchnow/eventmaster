@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "dependency-cruiser": "18.9.1",
-    "oxlint": "1.98.0",
+    "oxlint": "1.99.0",
     "typescript": "^5.9.3"
   }
 }
